@@ -124,7 +124,7 @@ export default function ContactSection() {
                   name="email"
                   type="email"
                   autoComplete="email"
-                  placeholder="Enter your Total No of Vehicles:"
+                  placeholder="Enter your email"
                   value={form.email}
                   onChange={handleChange}
                   aria-invalid={Boolean(errors.email)}
