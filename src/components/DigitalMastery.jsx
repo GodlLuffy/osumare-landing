@@ -1,4 +1,4 @@
-import digitalMasteryImg from '../assets/images/digital-mastery.webp'
+import digitalMasteryImg from '../assets/images/digital.webp'
 
 export default function DigitalMastery() {
   return (

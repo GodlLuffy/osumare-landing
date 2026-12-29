@@ -1,5 +1,5 @@
-import heroHouseImg from '../assets/images/hero-house.webp'
-import heroSkylineImg from '../assets/images/hero-skyline.webp'
+import heroHouseImg from '../assets/images/house.webp'
+import heroSkylineImg from '../assets/images/background.webp'
 
 export default function Hero() {
   return (

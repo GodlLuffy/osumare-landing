@@ -1,4 +1,4 @@
-import optimizedPathImg from '../assets/images/optimized-path.webp'
+import optimizedPathImg from '../assets/images/home.webp'
 import { CONVERSION_STRATEGIES } from '../data/content'
 
 export default function ConversionSection() {

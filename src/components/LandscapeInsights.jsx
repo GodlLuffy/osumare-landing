@@ -1,5 +1,5 @@
 import { LANDSCAPE_INSIGHTS } from '../data/content'
-import weAreExpertImg from '../assets/images/we-are-expert.webp'
+import weAreExpertImg from '../assets/images/human.webp'
 import { ServiceIcon } from './Icons'
 
 export default function LandscapeInsights() {
